@@ -1,21 +1,54 @@
-Personal Portfolio
 
-A beginner personal portfolio website created using HTML. The project showcases my education, technical skills, projects, certification, and current learning journey.
+# Personal Portfolio Website 🌐
 
-Technologies Used
+A personal portfolio website created using HTML to showcase my education, technical skills, projects, certifications and learning journey.
 
-HTML5
+## 👩‍💻 About Me
 
-Projects Included
+I'm a SYBCA student interested in programming, Artificial Intelligence and Data Analytics.
 
-Number Guessing Game — Python
-To-Do List — Python
-Personal Portfolio — HTML
+I enjoy learning new technologies and building practical projects to improve my skills.
 
-Currently Learning
+## 🛠️ Technologies Used
 
-CSS
-JavaScript
-C++
-Data Structures & Algorithms
-Git & GitHub
+- HTML5
+
+## 🎓 Education
+
+- Bachelor of Computer Applications (BCA)
+- Currently pursuing Second Year BCA
+
+## 💻 Technical Skills
+
+- C
+- C++
+- Python
+- HTML
+- SQL (Currently Learning)
+
+## 🚀 Projects
+
+- Number Guessing Game – Python
+- To-Do List – Python
+- Personal Portfolio Website – HTML
+
+## 📜 Certification
+
+- Deloitte Australia – Data Analytics Job Simulation (Forage)
+
+## 📖 Currently Learning
+
+- SQL and MySQL
+- Data Structures & Algorithms in C++
+- Git and GitHub
+
+## 🎯 Career Goals
+
+- Build practical programming projects
+- Improve problem-solving skills
+- Develop skills in AI and Data Analytics
+- Prepare for internship opportunities
+
+---
+
+⭐ Thank you for visiting my portfolio!
